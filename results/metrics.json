@@ -1,0 +1,16 @@
+{
+  "messages": 5158,
+  "test_messages": 1032,
+  "accuracy": 0.983,
+  "precision": 0.982,
+  "recall": 0.875,
+  "caught_spam": 112,
+  "missed_spam": 16,
+  "false_alarms": 2,
+  "correct_ham": 902,
+  "cross_validation": {
+    "accuracy": 0.988,
+    "precision": 0.985,
+    "recall": 0.916
+  }
+}
